@@ -43,5 +43,5 @@ I don’t start with models. I start with understanding.
 
 Connect
 
-LinkedIn: YOUR_LINKEDIN
-Email: YOUR_EMAIL
+LinkedIn: www.linkedin.com/in/ekta-mishra-481501343
+Email: ektamishra00100@gmail.com
