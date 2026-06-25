@@ -1,16 +1,47 @@
-## Hi there 👋
+Ekta
 
-<!--
-**ektamishra0-1/ektamishra0-1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+⸻
 
-Here are some ideas to get you started:
+AI · Data Science · Statistics · Bio Systems
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I’m a builder focused on AI, data science, and healthcare systems, with an emphasis on understanding problems through statistics before building solutions.
+
+Right now, I’m exploring how data, models, and systems come together in real-world domains like healthcare and intelligent agents.
+
+⸻
+
+Focus Areas
+
+* Statistics & Probability
+* Machine Learning & Deep Learning
+* AI for Healthcare
+* Data-driven systems and applications
+* Early-stage AI agents (Opportunity OS)
+
+⸻
+
+Current Work
+
+* AI models for medical imaging and health data
+* Mobile-based health tracking systems
+* Opportunity OS (AI system for discovery and analysis)
+* Strengthening fundamentals in statistics and ML
+
+⸻
+
+Tech Stack
+
+Python · SQL · Pandas · NumPy · Scikit-learn · TensorFlow (learning) · SQLite · Flutter (basic)
+
+⸻
+
+Philosophy
+
+I don’t start with models. I start with understanding.
+
+⸻
+
+Connect
+
+LinkedIn: YOUR_LINKEDIN
+Email: YOUR_EMAIL
